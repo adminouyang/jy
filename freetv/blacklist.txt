@@ -315,3 +315,5 @@ hoytv-live-stream.hoy.tv
 51.83.6.5
 116.52.173.168
 175.10.228.163
+cdn3.indevs.in
+hrtv.118138.xyz
