@@ -318,3 +318,4 @@ hoytv-live-stream.hoy.tv
 cdn3.indevs.in
 hrtv.118138.xyz
 m.italkbbtv.com
+182.115.48.2
