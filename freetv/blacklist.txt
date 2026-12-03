@@ -326,3 +326,5 @@ hlsal-ldvt.qing.mgtv.com
 107.150.52.50
 tntgjhjb.live.sxmty.com
 aegis-cloudfront-1.tubi.video
+live.wcetv.com
+173.208.234.146
