@@ -328,3 +328,7 @@ tntgjhjb.live.sxmty.com
 aegis-cloudfront-1.tubi.video
 live.wcetv.com
 173.208.234.146
+lmt.scqstv.cn
+my9.ltd
+play-sh13.quklive.com
+114.228.118.193
