@@ -343,3 +343,8 @@ srs.iyb983.cn
 www.ogrehq.com
 121.29.157.210
 qnhi-hls.gzstv.com
+116.52.173.117
+175.0.79.89
+l.cztvcloud.com
+42.94.209.181
+nklive.nbs.cn
