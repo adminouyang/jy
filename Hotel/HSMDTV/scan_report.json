@@ -1,7 +1,7 @@
 {
-  "scan_time": "2026-12-16 09:45:25",
-  "total_verified_links": 168,
-  "total_unique_channels": 65,
+  "scan_time": "2026-12-17 02:03:18",
+  "total_verified_links": 126,
+  "total_unique_channels": 58,
   "channels_by_category": {
     "央视频道": [
       "CCTV1",
@@ -55,10 +55,7 @@
       "三沙卫视"
     ],
     "电影频道": [
-      "BesTV电影",
-      "江苏影视",
-      "峨眉电影",
-      "华数电影"
+      "江苏影视"
     ],
     "江苏频道": [
       "江苏城市",
@@ -66,66 +63,25 @@
       "江苏体育休闲",
       "南京科教"
     ],
-    "四川频道": [
-      "四川乡村",
-      "四川文化旅游",
-      "四川宣传片"
-    ],
     "福建频道": [
       "福建综合"
     ],
-    "少儿频道": [
-      "金鹰卡通"
-    ],
     "其他频道": [
       "金鹰纪实",
-      "华数爱电影",
-      "IPTV5体育",
       "IPTV3综艺",
-      "华数爱大剧"
+      "华数爱大剧",
+      "华数爱电影",
+      "IPTV5体育"
     ]
   },
   "channels_by_isp": {
     "四川电信": [
-      "BesTV电影",
-      "CCTV1",
-      "CCTV10",
       "CCTV11",
-      "CCTV12",
-      "CCTV13",
-      "CCTV14",
-      "CCTV15",
       "CCTV16",
       "CCTV2",
-      "CCTV3",
       "CCTV4",
-      "CCTV5",
-      "CCTV5+",
       "CCTV6",
-      "CCTV7",
-      "CCTV8",
-      "CCTV9",
-      "东南卫视",
-      "东方卫视",
-      "北京卫视",
-      "华数电影",
-      "四川乡村",
-      "四川卫视",
-      "四川宣传片",
-      "四川文化旅游",
-      "安徽卫视",
-      "峨眉电影",
-      "广东卫视",
-      "江苏卫视",
-      "江西卫视",
-      "河南卫视",
-      "浙江卫视",
-      "深圳卫视",
-      "湖北卫视",
-      "湖南卫视",
-      "贵州卫视",
-      "重庆卫视",
-      "金鹰卡通"
+      "CCTV8"
     ],
     "江苏电信": [
       "CCTV1",
@@ -228,6 +184,7 @@
       "CCTV7",
       "CCTV8",
       "CCTV9",
+      "东南卫视",
       "东方卫视",
       "北京卫视",
       "四川卫视",
@@ -245,321 +202,98 @@
       "福建综合",
       "贵州卫视",
       "辽宁卫视",
+      "重庆卫视",
       "黑龙江卫视"
     ]
   },
   "best_channels": {
-    "CCTV8": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/8/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV10": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/10/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV14": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/14/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV1": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/1/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV6": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/6/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV9": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/9/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV3": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/3/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
     "CCTV2": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/2/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
+      "url": "http://60.13.52.236:65500/newlive/live/hls/2/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
       "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "湖南卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/19/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV16": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/17/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV7": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/7/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV5": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/5/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV4": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/4/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "四川卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/18/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV5+": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/16/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
-    },
-    "CCTV12": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/12/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "央视频道",
-      "speed_MB_s": 0.67
+      "speed_MB_s": 0.32
     },
     "CCTV11": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/11/live.m3u8",
-      "ip": "118.122.144.115",
+      "url": "http://60.13.52.236:65500/newlive/live/hls/11/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV6": {
+      "url": "http://120.40.39.246:352/newlive/live/hls/7/live.m3u8",
+      "ip": "120.40.39.246",
+      "port": 352,
+      "isp": "福建电信",
+      "category": "央视频道",
+      "speed_MB_s": 0.12
+    },
+    "CCTV4": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/4/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV8": {
+      "url": "http://120.40.39.246:352/newlive/live/hls/9/live.m3u8",
+      "ip": "120.40.39.246",
+      "port": 352,
+      "isp": "福建电信",
+      "category": "央视频道",
+      "speed_MB_s": 0.12
+    },
+    "CCTV16": {
+      "url": "http://118.122.144.84:8888/newlive/live/hls/17/live.m3u8",
+      "ip": "118.122.144.84",
       "port": 8888,
       "isp": "四川电信",
       "category": "央视频道",
-      "speed_MB_s": 0.67
+      "speed_MB_s": 0.03
     },
     "CCTV13": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/13/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
+      "url": "http://60.13.52.236:65500/newlive/live/hls/16/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
       "category": "央视频道",
-      "speed_MB_s": 0.67
+      "speed_MB_s": 0.32
     },
     "江苏卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
+      "url": "http://60.13.52.236:65500/newlive/live/hls/20/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.67
+      "speed_MB_s": 0.32
     },
-    "CCTV15": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/15/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
+    "江苏影视": {
+      "url": "http://221.226.51.220:50081/newlive/live/hls/22/live.m3u8",
+      "ip": "221.226.51.220",
+      "port": 50081,
+      "isp": "江苏电信",
+      "category": "电影频道",
+      "speed_MB_s": 0.06
+    },
+    "CCTV14": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/14/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
       "category": "央视频道",
-      "speed_MB_s": 0.67
+      "speed_MB_s": 0.32
     },
-    "浙江卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/21/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "北京卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/23/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "江西卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/24/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "东方卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/22/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "东南卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/25/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "贵州卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/27/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "重庆卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/26/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "湖北卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/28/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "安徽卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "河南卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/30/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "广东卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/31/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "深圳卫视": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/33/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.67
-    },
-    "峨眉电影": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/32/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "电影频道",
-      "speed_MB_s": 0.67
-    },
-    "四川文化旅游": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/34/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "四川频道",
-      "speed_MB_s": 0.67
-    },
-    "四川乡村": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/36/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "四川频道",
-      "speed_MB_s": 0.67
-    },
-    "华数电影": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "电影频道",
-      "speed_MB_s": 0.67
-    },
-    "BesTV电影": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/39/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "电影频道",
-      "speed_MB_s": 0.67
-    },
-    "金鹰卡通": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/40/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "少儿频道",
-      "speed_MB_s": 0.67
-    },
-    "四川宣传片": {
-      "url": "http://118.122.144.115:8888/newlive/live/hls/41/live.m3u8",
-      "ip": "118.122.144.115",
-      "port": 8888,
-      "isp": "四川电信",
-      "category": "四川频道",
-      "speed_MB_s": 0.67
+    "CCTV1": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/1/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
     },
     "江苏综艺": {
       "url": "http://221.226.51.220:50081/newlive/live/hls/20/live.m3u8",
@@ -569,6 +303,110 @@
       "category": "江苏频道",
       "speed_MB_s": 0.06
     },
+    "浙江卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/21/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "广西卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/42/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "湖南卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/19/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "天津卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/28/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "重庆卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/37/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "广东卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/23/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV15": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/15/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV3": {
+      "url": "http://120.40.39.246:352/newlive/live/hls/3/live.m3u8",
+      "ip": "120.40.39.246",
+      "port": 352,
+      "isp": "福建电信",
+      "category": "央视频道",
+      "speed_MB_s": 0.12
+    },
+    "CCTV12": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/12/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "山东卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/27/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "云南卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/43/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV9": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/9/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "贵州卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/31/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
     "江苏城市": {
       "url": "http://221.226.51.220:50081/newlive/live/hls/19/live.m3u8",
       "ip": "221.226.51.220",
@@ -577,60 +415,28 @@
       "category": "江苏频道",
       "speed_MB_s": 0.06
     },
+    "CCTV7": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/7/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "央视频道",
+      "speed_MB_s": 0.32
+    },
+    "CCTV5": {
+      "url": "http://120.40.39.246:352/newlive/live/hls/5/live.m3u8",
+      "ip": "120.40.39.246",
+      "port": 352,
+      "isp": "福建电信",
+      "category": "央视频道",
+      "speed_MB_s": 0.12
+    },
     "江苏体育休闲": {
       "url": "http://221.226.51.220:50081/newlive/live/hls/21/live.m3u8",
       "ip": "221.226.51.220",
       "port": 50081,
       "isp": "江苏电信",
       "category": "江苏频道",
-      "speed_MB_s": 0.06
-    },
-    "广西卫视": {
-      "url": "http://221.226.51.220:50081/newlive/live/hls/25/live.m3u8",
-      "ip": "221.226.51.220",
-      "port": 50081,
-      "isp": "江苏电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.06
-    },
-    "天津卫视": {
-      "url": "http://120.40.39.246:352/newlive/live/hls/32/live.m3u8",
-      "ip": "120.40.39.246",
-      "port": 352,
-      "isp": "福建电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.13
-    },
-    "山东卫视": {
-      "url": "http://120.40.39.246:352/newlive/live/hls/26/live.m3u8",
-      "ip": "120.40.39.246",
-      "port": 352,
-      "isp": "福建电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.13
-    },
-    "黑龙江卫视": {
-      "url": "http://120.40.39.246:352/newlive/live/hls/29/live.m3u8",
-      "ip": "120.40.39.246",
-      "port": 352,
-      "isp": "福建电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.13
-    },
-    "三沙卫视": {
-      "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
-      "ip": "221.226.51.220",
-      "port": 50081,
-      "isp": "江苏电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.06
-    },
-    "江苏影视": {
-      "url": "http://221.226.51.220:50081/newlive/live/hls/22/live.m3u8",
-      "ip": "221.226.51.220",
-      "port": 50081,
-      "isp": "江苏电信",
-      "category": "电影频道",
       "speed_MB_s": 0.06
     },
     "金鹰纪实": {
@@ -641,6 +447,22 @@
       "category": "其他频道",
       "speed_MB_s": 0.06
     },
+    "深圳卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/24/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "河南卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/39/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
     "南京科教": {
       "url": "http://221.226.51.220:50081/newlive/live/hls/43/live.m3u8",
       "ip": "221.226.51.220",
@@ -649,45 +471,37 @@
       "category": "江苏频道",
       "speed_MB_s": 0.06
     },
-    "云南卫视": {
-      "url": "http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8",
+    "安徽卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/33/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "黑龙江卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/25/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "三沙卫视": {
+      "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
       "ip": "221.226.51.220",
       "port": 50081,
       "isp": "江苏电信",
       "category": "卫视频道",
       "speed_MB_s": 0.06
     },
-    "华数爱电影": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/6/live.m3u8",
+    "CCTV10": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/10/live.m3u8",
       "ip": "60.13.52.236",
       "port": 65500,
       "isp": "甘肃联通",
-      "category": "其他频道",
-      "speed_MB_s": 0.03
-    },
-    "甘肃卫视": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/17/live.m3u8",
-      "ip": "60.13.52.236",
-      "port": 65500,
-      "isp": "甘肃联通",
-      "category": "卫视频道",
-      "speed_MB_s": 0.03
-    },
-    "辽宁卫视": {
-      "url": "http://120.40.39.246:352/newlive/live/hls/35/live.m3u8",
-      "ip": "120.40.39.246",
-      "port": 352,
-      "isp": "福建电信",
-      "category": "卫视频道",
-      "speed_MB_s": 0.13
-    },
-    "IPTV5体育": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/5/live.m3u8",
-      "ip": "60.13.52.236",
-      "port": 65500,
-      "isp": "甘肃联通",
-      "category": "其他频道",
-      "speed_MB_s": 0.03
+      "category": "央视频道",
+      "speed_MB_s": 0.32
     },
     "IPTV3综艺": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/3/live.m3u8",
@@ -695,7 +509,7 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "其他频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
     },
     "华数爱大剧": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/8/live.m3u8",
@@ -703,7 +517,63 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "其他频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
+    },
+    "华数爱电影": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/6/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "其他频道",
+      "speed_MB_s": 0.32
+    },
+    "甘肃卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/17/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "IPTV5体育": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/5/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "其他频道",
+      "speed_MB_s": 0.32
+    },
+    "东方卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/18/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "北京卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/22/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "辽宁卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/29/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "四川卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/36/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
     },
     "河北卫视": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/34/live.m3u8",
@@ -711,7 +581,31 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
+    },
+    "江西卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/30/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "东南卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/35/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
+    },
+    "湖北卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/26/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
     },
     "吉林卫视": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/41/live.m3u8",
@@ -719,23 +613,7 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.03
-    },
-    "西藏卫视": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/45/live.m3u8",
-      "ip": "60.13.52.236",
-      "port": 65500,
-      "isp": "甘肃联通",
-      "category": "卫视频道",
-      "speed_MB_s": 0.03
-    },
-    "青海卫视": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8",
-      "ip": "60.13.52.236",
-      "port": 65500,
-      "isp": "甘肃联通",
-      "category": "卫视频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
     },
     "陕西卫视": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/38/live.m3u8",
@@ -743,15 +621,23 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
     },
-    "山西卫视": {
-      "url": "http://60.13.52.236:65500/newlive/live/hls/47/live.m3u8",
+    "西藏卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/45/live.m3u8",
       "ip": "60.13.52.236",
       "port": 65500,
       "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
+    },
+    "青海卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
     },
     "宁夏卫视": {
       "url": "http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8",
@@ -759,7 +645,15 @@
       "port": 65500,
       "isp": "甘肃联通",
       "category": "卫视频道",
-      "speed_MB_s": 0.03
+      "speed_MB_s": 0.32
+    },
+    "山西卫视": {
+      "url": "http://60.13.52.236:65500/newlive/live/hls/47/live.m3u8",
+      "ip": "60.13.52.236",
+      "port": 65500,
+      "isp": "甘肃联通",
+      "category": "卫视频道",
+      "speed_MB_s": 0.32
     },
     "福建综合": {
       "url": "http://120.40.39.246:352/newlive/live/hls/18/live.m3u8",
@@ -767,7 +661,15 @@
       "port": 352,
       "isp": "福建电信",
       "category": "福建频道",
-      "speed_MB_s": 0.13
+      "speed_MB_s": 0.12
+    },
+    "CCTV5+": {
+      "url": "http://120.40.39.246:352/newlive/live/hls/6/live.m3u8",
+      "ip": "120.40.39.246",
+      "port": 352,
+      "isp": "福建电信",
+      "category": "央视频道",
+      "speed_MB_s": 0.12
     }
   }
 }
