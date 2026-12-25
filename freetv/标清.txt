@@ -1,58 +1,55 @@
 #genre#
-更新时间,20261225 01:34:09
+更新时间,20261225 10:56:01
 
 央视频道,#genre#
 CCTV1,http://61.136.172.236:9901/tsfile/live/0001_1.m3u8
-CCTV1,http://61.136.172.236:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1,https://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 CCTV2,http://180.113.167.105:60001/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV2,http://104.152.209.49:8181/720p/cctv2.m3u8
 CCTV2,https://php.jdshipin.com/TVOD/iptv.php?id=cctv2
 CCTV3,http://180.113.167.105:60001/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3,http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 CCTV3,https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
-CCTV4,http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4,http://112.99.193.34:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV4,http://104.152.209.49:8181/720p/cctv4.m3u8
 CCTV4,https://php.jdshipin.com/TVOD/iptv.php?id=cctv4
 CCTV5,http://112.99.193.34:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5,http://122.136.195.178:8085/hls/5/index.m3u8
 CCTV5,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5
 CCTV5+,http://61.136.172.236:9901/tsfile/live/0016_1.m3u8
 CCTV5+,http://61.136.172.236:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
 CCTV6,http://180.113.167.105:60001/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV6,http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://112.99.193.34:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://61.136.172.236:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV6,http://61.136.172.236:9901/tsfile/live/0006_1.m3u8
 CCTV6,https://php.jdshipin.com/TVOD/iptv.php?id=cctv6
-CCTV7,http://180.113.167.105:60001/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,http://112.99.193.34:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7,http://180.113.167.105:60001/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,https://php.jdshipin.com/TVOD/iptv.php?id=cctv7
 CCTV8,http://180.113.167.105:60001/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV8,http://104.152.209.49:8181/720p/cctv8.m3u8
 CCTV8,http://61.136.172.236:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8,https://php.jdshipin.com/TVOD/iptv.php?id=cctv8
+CCTV9,http://112.99.193.34:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://61.136.172.236:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://61.136.172.236:9901/tsfile/live/0009_1.m3u8
 CCTV9,https://xykt-fix.github.io/Y77.m3u8
 CCTV9,https://php.jdshipin.com/TVOD/iptv.php?id=cctv9
-CCTV10,http://180.113.167.105:60001/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV10,http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://112.99.193.34:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV10,http://180.113.167.105:60001/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://61.136.172.236:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10,http://61.136.172.236:9901/tsfile/live/0010_1.m3u8
 CCTV10,https://php.jdshipin.com/TVOD/iptv.php?id=cctv10
 CCTV11,http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/chunklist_w744036192_b1000000.m3u8
+CCTV11,http://112.99.193.34:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://61.136.172.236:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,http://61.136.172.236:9901/tsfile/live/0011_1.m3u8
 CCTV11,http://180.165.12.42:50001/tsfile/live/0001_11.m3u8?key=txiptv&playlive=1&authid=0
 CCTV11,https://php.jdshipin.com/TVOD/iptv.php?id=cctv11
-CCTV12,http://124.90.45.52:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12,http://112.99.193.34:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12,http://122.136.195.178:8085/hls/12/index.m3u8
+CCTV12,http://104.152.209.49:8181/720p/cctv12.m3u8
 CCTV12,http://61.136.172.236:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV12,https://php.jdshipin.com/TVOD/iptv.php?id=cctv12
 CCTV13,http://180.113.167.105:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13,http://124.90.45.52:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13,http://112.99.193.34:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://61.136.172.236:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,https://10.fast.hidns.vip/163189/cctv13/
 CCTV13,https://php.jdshipin.com/TVOD/iptv.php?id=cctv13
@@ -64,6 +61,7 @@ CCTV15,http://180.113.167.105:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=
 CCTV15,http://61.136.172.236:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV15,https://php.jdshipin.com/TVOD/iptv.php?id=cctv15
 CCTV16,https://php.jdshipin.com/TVOD/iptv.php?id=cctv16
+CCTV17,http://122.136.195.178:8085/hls/17/index.m3u8
 CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 第一剧场,http://104.152.209.49:8181/720p/dyjc.m3u8
 怀旧剧场,http://104.152.209.49:8181/720p/hjjc.m3u8
@@ -77,42 +75,43 @@ CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 央视文化精品,http://104.152.209.49:8181/720p/ysjp.m3u8
 女性时尚,http://104.152.209.49:8181/720p/nxss.m3u8
 百姓健康,http://104.152.209.49:8181/720p/wsjk.m3u8
+电影频道,#genre#
+CHC动作电影,http://116.52.173.166:1234/644368714
+CHC家庭影院,http://116.52.173.166:1234/644368373
 卫视频道,#genre#
+重温经典,http://104.152.209.49:8181/720p/cwjd.m3u8
 湖南卫视,http://180.113.167.105:60001/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-浙江卫视,http://104.152.209.49:8181/720p/zjws.m3u8
-东方卫视,http://104.152.209.49:8181/720p/dfws.m3u8
+浙江卫视,http://180.113.167.105:60001/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://180.113.167.105:60001/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://104.152.209.49:8181/720p/bjws.m3u8
 江苏卫视,http://180.113.167.105:60001/tsfile/live/0127_2.m3u8?key=txiptv&playlive=1&authid=0
+江苏卫视,http://104.152.209.49:8181/720p/jsws.m3u8
 安徽卫视,http://104.152.209.49:8181/720p/ahws.m3u8
-四川卫视,http://118.193.115.2:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+重庆卫视,http://116.52.173.166:1234/738910914
 东南卫视,http://180.113.167.105:60001/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+东南卫视,http://116.52.173.166:1234/849116810
 深圳卫视,http://104.152.209.49:8181/720p/szws.m3u8
 广东卫视,http://180.113.167.105:60001/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-广东卫视,http://104.152.209.49:8181/720p/gdws.m3u8
-广西卫视,http://118.193.115.2:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
 厦门卫视,http://192.151.150.154/live/xmws.m3u8
 河北卫视,http://104.152.209.49:8181/720p/hews.m3u8
-河南卫视,http://118.193.115.2:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-河南卫视,http://104.152.209.49:8181/720p/haws.m3u8
-吉林卫视,http://180.165.12.42:50001/tsfile/live/0001_36.m3u8?key=txiptv&playlive=1&authid=0
-内蒙古卫视,http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+河南卫视,http://116.52.173.166:1234/790187291
+吉林卫视,http://116.52.173.166:1234/947472500
 辽宁卫视,http://180.113.167.105:60001/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-青海卫视,http://118.193.115.2:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+宁夏卫视,http://116.52.173.166:1234/738910535
+青海卫视,http://116.52.173.166:1234/947472506
 山东卫视,http://180.113.167.105:60001/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 山东卫视,http://104.152.209.49:8181/720p/sdws.m3u8
-山西卫视,http://118.193.115.2:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 天津卫视,http://104.152.209.49:8181/720p/tjws.m3u8
-云南卫视,http://118.193.115.2:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+海南卫视,http://116.52.173.166:1234/947472502
 海峡卫视,https://10.fast.hidns.vip/163189/hxws/
-陕西卫视,http://118.193.115.2:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-大湾区卫视,http://38.75.136.137:98/gslb/dsdqpub/gdgj.m3u8?auth=testpub
-北京频道,#genre#
-北京新闻,http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
+三沙卫视,http://116.52.173.166:1234/961023778
 江苏频道,#genre#
 沭阳综合,http://shuyang-tv-hls.cm.jstv.com/shuyang-tv/shuyangzh.m3u8
 涟水综合,http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8
 涟水综合,http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd
+广东频道,#genre#
+广东珠江,http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+广东珠江,http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 广西频道,#genre#
 田东综合,http://pulls.myun.tv/live/0dkp33j5.m3u8
 湖南频道,#genre#
@@ -127,15 +126,16 @@ CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 长沙政法,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSZFMPP360.m3u8
 湖北频道,#genre#
 湖北生活,http://38.75.136.137:98/gslb/dsdqpub/hbty.m3u8?auth=testpub
+武汉新闻综合,https://ls.qingting.fm/live/20198/64k.m3u8
 浙江频道,#genre#
 绍兴新闻综合,https://ali-xwl.cztv.com/live/shaoxingds.m3u8
 四川频道,#genre#
-广安公共,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 广安公共,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
-广安公共,http://live1.gatv.com.cn:85/live/GGPD.m3u8
+广安公共,http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 吉林频道,#genre#
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 港·澳·台,#genre#
+凤凰中文,http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰中文,http://r.jdshipin.com/cCCzW
 凤凰中文,http://ktpremium.world:2095/live/80996723/20332/492398.ts
 凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts
@@ -158,10 +158,11 @@ TVB Plus,http://r.jdshipin.com/ndGgS
 TVB Plus,https://10.fast.hidns.vip/163189/tvbp/
 TVB Plus,http://ktpremium.world:2095/live/80996723/20332/910934.ts
 TVB J1,http://ktpremium.world:2095/live/80996723/20332/870537.ts
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,http://r.jdshipin.com/62WM7
 翡翠台,http://r.jdshipin.com/qClQf
-翡翠台,http://r.jdshipin.com/n90gt
 翡翠台,http://r.jdshipin.com/qrfbg
+翡翠台,http://r.jdshipin.com/n90gt
 翡翠台,http://r.jdshipin.com/GeWKr
 翡翠台,https://10.fast.hidns.vip/163189/fct/
 翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts
@@ -208,8 +209,8 @@ TVBS新闻台,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifen
 爱奇艺,http://ktpremium.world:2095/live/80996723/20332/912840.ts
 東森新聞,http://ktpremium.world:2095/live/80996723/20332/870544.ts
 东森戏剧,http://ktpremium.world:2095/live/80996723/20332/1003296.ts
-寰宇新聞台,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 寰宇新聞台,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8?checkedby:iptvcat.com
+寰宇新聞台,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 寰宇新聞台,http://ktpremium.world:2095/live/80996723/20332/857803.ts
 台视,http://ktpremium.world:2095/live/80996723/20332/515021.ts
 台视新闻,http://ktpremium.world:2095/live/80996723/20332/515200.ts
@@ -251,15 +252,110 @@ NOW 70s,https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
 NOW 70s,https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8
 NOW 80s,https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8
 动画频道,#genre#
+优漫卡通,http://116.52.173.166:1234/626064703
 金鹰卡通,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/JYKTMPP360.m3u8
+嘉佳卡通,http://116.52.173.166:1234/614952364
+中华小当家,https://live.ottiptv.cc/huya/11342413
+猫和老鼠,https://live.ottiptv.cc/huya/11352879
+经典剧场,#genre#
+神雕侠侣,https://lunbo.ottiptv.cc/yy/1351762426
+新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354490667
+宰相刘罗锅,https://lunbo.ottiptv.cc/yy/1353892468
+倚天屠龙记,https://lunbo.ottiptv.cc/yy/1354282410
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1460463356
+封神榜,https://lunbo.ottiptv.cc/yy/1353426319
+神医喜来乐,https://lunbo.ottiptv.cc/yy/1382714119
+闯关东,https://lunbo.ottiptv.cc/yy/1383546866
+狂飙,https://lunbo.ottiptv.cc/yy/14072363
+狂飙,https://lunbo.ottiptv.cc/yy/1382626335
+武林外传,https://lunbo.ottiptv.cc/yy/1355344777
+情满四合院,https://lunbo.ottiptv.cc/yy/1382736848
+娘亲舅大,https://lunbo.ottiptv.cc/yy/1354932360
+经典电影,#genre#
+苍狼特战突击,https://lunbo.ottiptv.cc/yy/1382736849
+战俘营大逃亡,https://lunbo.ottiptv.cc/yy/1354930915
 其它频道,#genre#
-老高与小茉的死忠粉,https://lunbo.ottiptv.cc/douyu/236461
+YY用户,https://lunbo.ottiptv.cc/yy/1382851524
+YY用户,https://lunbo.ottiptv.cc/yy/1382736975
+YY用户,https://lunbo.ottiptv.cc/yy/1382736888
+YY用户,https://lunbo.ottiptv.cc/yy/1382745084
+YY用户,https://lunbo.ottiptv.cc/yy/1382851582
+YY用户,https://lunbo.ottiptv.cc/yy/1382851601
+YY用户,https://lunbo.ottiptv.cc/yy/1382851540
+YY用户,https://lunbo.ottiptv.cc/yy/1382851541
+二号交通站,https://lunbo.ottiptv.cc/yy/1382735582
+二号交通站,https://lunbo.ottiptv.cc/yy/1354930965
+第8号当铺,https://lunbo.ottiptv.cc/yy/1382736905
+易中天品三国,https://lunbo.ottiptv.cc/yy/1354931498
+知否知否应是绿肥红瘦,https://lunbo.ottiptv.cc/yy/1354936134
+魔幻手机,https://lunbo.ottiptv.cc/yy/1382735544
+少年包青天第三部,https://lunbo.ottiptv.cc/yy/1382736814
+情满四合院-高分电视剧,https://lunbo.ottiptv.cc/yy/1382735541
+无敌县令,https://lunbo.ottiptv.cc/yy/1354932390
+憨豆先生-经典喜剧,https://lunbo.ottiptv.cc/yy/1354936239
+亲爱的热爱的,https://lunbo.ottiptv.cc/yy/1354932433
+粟裕大将-影视,https://lunbo.ottiptv.cc/yy/1354926542
+洪大哥系列,https://lunbo.ottiptv.cc/yy/1354888743
+中国味道 第4季-美食纪录片,https://lunbo.ottiptv.cc/yy/1382736845
+爆笑电影！王牌大贱谍2-3,https://lunbo.ottiptv.cc/yy/1382735556
+重生之超级赛亚人,https://lunbo.ottiptv.cc/yy/1354936124
+三国演义94年经典版,https://lunbo.ottiptv.cc/yy/1354936241
+明天和你-韩剧,https://lunbo.ottiptv.cc/yy/1382749905
+哑巴竟然会说话,https://lunbo.ottiptv.cc/yy/1354932427
+郝蕾演绎-情满四合院,https://lunbo.ottiptv.cc/yy/1382745089
+西游记后传,https://lunbo.ottiptv.cc/yy/1382736846
+0,https://lunbo.ottiptv.cc/yy/1382851580
+我爱我家,https://lunbo.ottiptv.cc/yy/1382735557
+周星星系列,https://lunbo.ottiptv.cc/yy/1354888671
+穿越时空的爱恋,https://lunbo.ottiptv.cc/yy/1382735567
+在悬崖边缘狂舞,https://lunbo.ottiptv.cc/yy/1382749910
+靓剑,https://lunbo.ottiptv.cc/yy/1356043643
+【靓剑】乐乐陪看,https://lunbo.ottiptv.cc/yy/1352946111
+少年包青天,https://lunbo.ottiptv.cc/yy/1356043677
+天龙 神雕金庸,https://lunbo.ottiptv.cc/yy/1356043609
+甜心 正在直播,https://lunbo.ottiptv.cc/yy/1454732419
+林正英-经典电影,https://lunbo.ottiptv.cc/yy/34229877
+经典抗战剧,https://lunbo.ottiptv.cc/yy/1354555195
+纪晓岚,https://lunbo.ottiptv.cc/yy/1354143978
+豪哥带我们发财,https://lunbo.ottiptv.cc/yy/23402146
+隋唐英雄传,https://lunbo.ottiptv.cc/yy/1352475619
+真实案件系列,https://lunbo.ottiptv.cc/yy/1382671124
+李连杰功夫 经典武侠,https://lunbo.ottiptv.cc/yy/74613175
+进来 陪你看动漫,https://lunbo.ottiptv.cc/yy/1352866135
+康熙微服私访记,https://lunbo.ottiptv.cc/yy/1352811698
+超喜剧地下交通站男神贾贵,https://lunbo.ottiptv.cc/yy/1353428972
+燕双鹰,https://lunbo.ottiptv.cc/yy/1354143942
+燕双鹰,https://lunbo.ottiptv.cc/yy/1352227153
+港片 喜剧 动作,https://lunbo.ottiptv.cc/yy/1355480591
+士兵突击,https://lunbo.ottiptv.cc/yy/1382768483
+小玲儿 正在直播,https://lunbo.ottiptv.cc/yy/1351814644
+周星驰喜剧武侠恐怖好看,https://lunbo.ottiptv.cc/yy/29945997
+破案港剧,https://lunbo.ottiptv.cc/yy/1350670730
+我和僵尸有个约会,https://lunbo.ottiptv.cc/yy/1354143966
+国漫动漫,https://lunbo.ottiptv.cc/yy/1354768828
+济公,https://lunbo.ottiptv.cc/yy/1355265814
+83射雕英雄传,https://lunbo.ottiptv.cc/yy/1354210357
+西游记后传 蓝光,https://lunbo.ottiptv.cc/yy/1353392400
+经典港片 枪战片,https://lunbo.ottiptv.cc/yy/1414765799
+经典港片动作搞笑,https://lunbo.ottiptv.cc/yy/1459869766
+赌神 港片 喜剧,https://lunbo.ottiptv.cc/yy/1355112116
+斗罗小舞 正在直播,https://lunbo.ottiptv.cc/yy/1354768831
+鬼怪奇幻恐怖,https://lunbo.ottiptv.cc/yy/1382749525
+宝宝 正在直播,https://lunbo.ottiptv.cc/yy/1420843376
+薛仁贵传奇,https://lunbo.ottiptv.cc/yy/1355260662
+地下交通站,https://lunbo.ottiptv.cc/yy/1352227227
+【莲花楼】,https://lunbo.ottiptv.cc/yy/29067083
+鬼经典老片,https://lunbo.ottiptv.cc/yy/1463783198
+的直播间,https://lunbo.ottiptv.cc/yy/1354129442
+经典影视剧,https://lunbo.ottiptv.cc/yy/1353454489
+古装剧,https://lunbo.ottiptv.cc/yy/1356158015
+新主播,https://lunbo.ottiptv.cc/yy/1355179797
 白了个痴,https://lunbo.ottiptv.cc/douyu/319576
 周星驰的直播间,https://lunbo.ottiptv.cc/douyu/8257039
 武林萌主唐小姐,https://lunbo.ottiptv.cc/huya/11336726
 八度空间(新加坡),http://ktpremium.world:2095/live/80996723/20332/25812.ts
-龍華經典台,http://ktpremium.world:2095/live/80996723/20332/1029148.ts
 龍華經典台,https://8.fast.hidns.vip/163189/lhjd
+龍華經典台,http://ktpremium.world:2095/live/80996723/20332/1029148.ts
 亚洲新闻台,http://ktpremium.world:2095/live/80996723/20332/25837.ts
 tvN,http://ktpremium.world:2095/live/80996723/20332/1013757.ts
 tvN,https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?tvN
@@ -294,6 +390,7 @@ NewTV动作电影,https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7
 靖天戏剧,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 Arirang,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist.m3u8
 Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+Bloomberg Originals,https://jmp2.uk/stvp-USAJ30000041W
 CBS News,https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 CNBC Asia,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 CNBC_Asia,https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
@@ -304,9 +401,11 @@ Fox News,https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary_40
 France 24,https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8
 GB News,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-samsungnz/playlist.m3u8
 KNBC,https://nbculocallive.akamaized.net/hls/live/2037084/losangeles/stream1/master.m3u8
+Newsmax,http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 Sky News,https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master.m3u8
 SKY_News,https://xumo-drct-skynews-nc91a.fast.nbcuni.com/live/master.m3u8
 ZooMoo,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 长沙新闻,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSXWMPP360.m3u8
 安顺新闻,https://hplayer1.juyun.tv/camera/154379194.m3u8
 长白新闻综合,http://hplayer1.juyun.tv/camera/11347146.m3u8
+CCTV-12社会与法D,http://104.152.209.49:8181/720p/cctv12.m3u8
